@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-45KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge" alt="Visibility"> <img src="https://img.shields.io/badge/45%20KB-4A90E2?style=for-the-badge" alt="Size"> <img src="https://img.shields.io/badge/MatinDeevv-6366f1?style=for-the-badge" alt="Owner">
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 <p align="center">
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge) ![VBScript](https://img.shields.io/badge/VBScript-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell"> <img src="https://img.shields.io/badge/VBScript-2E86AB?style=for-the-badge" alt="VBScript">
 </p>
 
 ---
@@ -48,7 +48,7 @@ No detailed description available.
 
 ## ✨ Features
 
-- ✅ Coming soon
+<div class="feature"><strong>✅ Coming soon</strong></div>
 
 ---
 
@@ -56,7 +56,7 @@ No detailed description available.
 
 
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge) ![VBScript](https://img.shields.io/badge/VBScript-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell"> <img src="https://img.shields.io/badge/VBScript-2E86AB?style=for-the-badge" alt="VBScript">
 
 ---
 
@@ -157,5 +157,5 @@ All Rights Reserved. Internal use only.
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
 </p>
